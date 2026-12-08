@@ -10,4 +10,11 @@
 .containerBaixarAppsGeral {
     padding: 30px 10px 35px 10px;
     border-top: 1px solid var(--bordaSuave);
+    justify-content: flex-start;
+    height: 100%;
+}
+
+.areaBaixarApps {
+    padding: 10px;
+    gap: 10px;
 }

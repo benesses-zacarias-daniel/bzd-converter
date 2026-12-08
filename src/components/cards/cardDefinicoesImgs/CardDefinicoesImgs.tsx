@@ -1,51 +1,139 @@
 import style from "./CardDefinicoesImgs.module.css";
+//hooks
+import { useState } from "react";
 //Componentes
-import Img from "../../img/Img";
 import ContainerDiv from "../../common/containerDiv/ContainerDiv";
-import InputFile from "../../form/inputFile/InputFile";
-//Ícones
-import Upload from "../../../assets/icones/upload.svg";
-import addImagem from "../../../assets/icones/addImagem.svg";
+import InputRadio from "../../form/inputRadio/InputRadio";
+import InputRange from "../../form/inputRange/InputRange";
+import InputNormal from "../../form/inputNomal/InputNormal";
+
 
 const CardDefinicoesImgs = () => {
 
-    const imagensAceites = ["PNG", "JPG", "JPEG", "GIF", "BMP", "TIFF"];
+    const [novasDimensoes, setNovasDimensoes] = useState<boolean>(true);
+    const [qualidade, setQualidade] = useState<number>(0);
+    const [dimensao, setDimensao] = useState({ "largura": "0", "altura": "0" });
+
+    const onChangeNovasDimensoes = (mudar: boolean) => {
+        setNovasDimensoes(mudar);
+    }
+
+    const onChangeQualidade = (evt: React.ChangeEvent<HTMLInputElement>) => {
+        const { value } = evt.target;
+
+        setQualidade(Number(value));
+    }
+
+    const onChangeDimensao = (evt: React.ChangeEvent<HTMLInputElement>, alturaOuLargura: boolean) => {
+        const { value } = evt.target;
+        if (alturaOuLargura) {
+            setDimensao((prev) => {
+                return { ...prev, altura: value }
+            })
+
+            return;
+        }
+
+        setDimensao((prev) => {
+            return { ...prev, largura: value }
+        })
+
+        console.log(dimensao);
+    }
 
     return (
-        <ContainerDiv id={"areaSelectImg"} className={style.areaSelectImg} onClick={() => { }}
+        <ContainerDiv id={"areaDefinicoes"} className={style.areaDefinicoes} onClick={() => { }}
             children={
                 <>
-                    <label className={style.labelImg} htmlFor={"inputImagem"}>
-                        <div className={style.fundoImgLabel}>
-                            <Img src={Upload} alt={"Ícone de upload (Núvem)"} className={style.iconeInput} />
-                        </div>
-                        <h4>Arraste as taus imagens para aqui</h4>
-                        <p>ou seleciona os ficheiros no seu dispositivo</p>
-                        <label className={style.labelBtn} htmlFor={"inputImagem"}>
-                            <Img src={addImagem} alt={"Ícone de Adcioner Imagem"} className={style.labelBtnIcone} />
-                            <p>
-                                Selecionar imagens
-                            </p>
-                        </label>
-                        <ContainerDiv id={"imgsAceites"} className={style.imgsAceites} onClick={() => { }}
-                            children={
-                                imagensAceites?.map((imgAceite, pos) => {
-                                    return (
-                                        <div key={pos} className={style.imagens}>
-                                            <div className={style.imgAceite}>
-                                                <code>
-                                                    {imgAceite}
-                                                </code>
+                    <ContainerDiv id={"areaTituloDefinicoes"} className={style.areaTituloDefinicoes} onClick={() => { }}
+                        children={
+                            <>
+                                <h6>Definições</h6>
+                                <div className={style.formatoImg}>
+                                    WebP
+                                </div>
+                            </>
+                        }
+                    />
+                    <ContainerDiv id={"areaInputQualidade"} className={style.areaInputQualidade} onClick={() => { }}
+                        children={
+                            <>
+                                <div className={style.tituloQualidade}>
+                                    <h6>Qualidade</h6>
+                                    <div className={style.qualidade}>
+                                        {qualidade}%
+                                    </div>
+                                </div>
+                                <InputRange id={"inputQualidade"} style={{ background: `linear-gradient( to right, #E6F2Fe ${qualidade}%, #f8f9fdb6 ${qualidade}%)` }} onChange={(evt) => { onChangeQualidade(evt) }} value={qualidade} />
+                            </>
+
+                        }
+                    />
+                    <ContainerDiv id={"areaDimensoes"} className={style.areaDimensoes} onClick={() => { }}
+                        children={
+                            <>
+                                <p>Preservar dimensões originais</p>
+                                <ContainerDiv id={"areaEscolhaDimensoes"} className={style.areaEscolhaDimensoes} onClick={() => { }}
+                                    children={
+                                        <>
+                                            <div className={style.areaRadio}>
+                                                <InputRadio name={"destaque"} id={"sim"} value={""} checked={novasDimensoes === true ? true : false} onChange={() => { onChangeNovasDimensoes(true) }} />
+                                                <div className={style.areaLabelRad}>
+                                                    <label htmlFor="sim">Sim</label>
+                                                </div>
                                             </div>
-                                            {pos === imagensAceites?.length - 1 ? "" : <div className={style.ponto}></div>}
-                                        </div>
+                                            <div className={style.areaRadio}>
+                                                <InputRadio name={"destaque"} id={"nao"} value={""} checked={novasDimensoes === false ? true : false} onChange={() => { onChangeNovasDimensoes(false) }} />
+                                                <div className={style.areaLabelRad}>
+                                                    <label htmlFor="nao">Não</label>
+                                                </div>
+                                            </div>
+                                        </>
+                                    }
+                                />
+                                {
+                                    !novasDimensoes && (
+                                        <ContainerDiv id={"containerLarguraAltura"} className={style.containerLarguraAltura} onClick={() => { }}
+                                            children={
+                                                <>
+                                                    <div className={style.areaLarguraAltura}>
+                                                        <div className={style.areaLabelRad}>
+                                                            <label htmlFor="largura">Largura/width:</label>
+                                                        </div>
+                                                        <InputNormal id={"largura"} placeholder={"250"} type={"number"} value={dimensao.largura} onChange={(evt) => {
+                                                            onChangeDimensao(evt, false)
+                                                        }} />
+                                                    </div>
+                                                    <div className={style.areaLarguraAltura}>
+                                                        <div className={style.areaLabelRad}>
+                                                            <label htmlFor="altura">Altura/height:</label>
+                                                        </div>
+                                                        <InputNormal id={"altura"} placeholder={"250"} type={"number"} value={dimensao.altura} onChange={(evt) => {
+                                                            onChangeDimensao(evt, true)
+                                                        }} />
+                                                    </div>
+                                                </>
+                                            }
+                                        />
                                     )
-                                })
-                            } />
-                    </label>
-                    <div className={style.areaOcultarInput}>
-                        <InputFile id={"inputImagem"} value={""} onChange={() => { }} />
-                    </div>
+                                }
+                            </>
+
+                        }
+                    />
+                    <ContainerDiv id={"areaLocal"} className={style.areaLocal} onClick={() => { }}
+                        children={
+                            <>
+                                <p>Pasta de destino</p>
+                                <p>
+                                    <em>
+                                        /downloads
+                                    </em>
+                                </p>
+                            </>
+
+                        }
+                    />
                 </>
             }
         />

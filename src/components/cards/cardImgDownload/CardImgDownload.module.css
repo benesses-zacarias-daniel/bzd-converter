@@ -1,0 +1,79 @@
+.containerImgDownload {
+    width: 320px;
+    padding: 10px;
+}
+
+.containerImgDownload,
+.areaImgNome,
+.areaTamanhoStatus,
+.areaGuardarImagem,
+.linkDownloadImagem,
+.check {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.containerImgDownload,
+.areaImgNome,
+.linkDownloadImagem,
+.check {
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.containerImgDownload,
+.areaImgNome,
+.areaTamanhoStatus,
+.linkDownloadImagem {
+    gap: 10px;
+}
+
+.areaTamanhoStatus {
+    align-items: flex-start;
+    gap: 0;
+}
+
+.iconeCkeck {
+    width: 17px;
+    height: 17px;
+}
+
+.check {
+    gap: 3px;
+}
+
+.check p {
+    font-size: .8rem;
+    color: var(--sucesso);
+    font-weight: 504;
+}
+
+.imagemDownload {
+    width: 80px;
+    height: 70px;
+}
+
+.containerImgDownload,
+.imagemDownload {
+    border: 2px solid var(--bordaSuave);
+    border-radius: 10px;
+}
+
+.containerImgDownload {
+    border-radius: 15px;
+}
+
+.linkDownloadImagem {
+    text-decoration: none;
+    width: 95px;
+    height: 30px;
+    gap: 2px;
+    justify-content: center;
+    background: var(--azul);
+    border-radius: 5px;
+    font-weight: 700;
+    color: var(--branco);
+}

@@ -1,24 +1,10 @@
-.areaDefinicoes {
-    width: 330px;
-    gap: 15px;
-    border: 2px solid var(--bordaSuave);
-    padding: 15px;
-    border-radius: 10px;
-    background: var(--branco);
-
+.areaImgsSelecionadas {
+    padding: 10px;
 }
 
-.areaDefinicoes,
-.areaTituloDefinicoes,
-.tituloQualidade,
-.areaInputQualidade,
-.areaDimensoes,
-.areaLocal,
-.areaEscolhaDimensoes,
-.formatoImg,
-.qualidade,
-.containerLarguraAltura,
-.areaLarguraAltura {
+.areaImgsSelecionadas,
+.areaTituloSelecionadas,
+.areaSelecionadas {
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -26,87 +12,22 @@
     flex-wrap: wrap;
 }
 
-.areaTituloDefinicoes,
-.tituloQualidade,
-.areaDimensoes,
-.areaLocal,
-.areaEscolhaDimensoes,
-.containerLarguraAltura,
-.areaLarguraAltura {
+.areaTituloSelecionadas {
     flex-direction: row;
     justify-content: space-between;
 }
 
-.areaTituloDefinicoes,
-.tituloQualidade,
-.areaInputQualidade,
-.areaEscolhaDimensoes,
-.areaDimensoes,
-.areaLocal,
-.containerLarguraAltura,
-.areaLarguraAltura {
+.areaTituloSelecionadas {
+    justify-content: flex-start;
+}
+
+.areaImgsSelecionadas,
+.areaTituloSelecionadas,
+.areaSelecionadas {
     width: 100%;
 }
 
-.areaEscolhaDimensoes {
-    flex: 1;
-    justify-content: flex-end;
-    gap: 8px;
-}
-
-.areaTituloDefinicoes,
-.areaInputQualidade,
-.areaDimensoes,
-.areaLocal {
-    border-bottom: 1px solid var(--bordaSuave);
-    padding: 0px 0px 15px 0px;
-}
-
-.areaInputQualidade {
-    gap: 10px;
-}
-
-.areaLocal {
-    padding: 0;
-    border: none;
-}
-
-.areaRadio {
-    display: flex;
-    flex-direction: row;
-    gap: 5px;
-    align-items: center;
-    justify-content: flex-start;
-}
-
-.areaLabelRad {
-    width: auto;
-}
-
-.formatoImg,
-.qualidade {
-    background: var(--azulClaro);
-    width: auto;
-    border-radius: 10px;
-    width: 50px;
-    color: var(--azulEscuro);
-    font-weight: 700;
-}
-
-.formatoImg {
-    border: 1px solid var(--bordaSuave);
-}
-
-.areaLarguraAltura {
-    gap: 10px;
-    justify-content: flex-start;
-}
-
-.areaLarguraAltura input {
-    width: 220px;
-}
-
-.containerLarguraAltura {
-    gap: 15px;
+.areaSelecionadas {
     padding: 10px 0px 0px 0px;
+    gap: 10px;
 }

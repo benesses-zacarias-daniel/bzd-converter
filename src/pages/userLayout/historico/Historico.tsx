@@ -10,7 +10,7 @@ const Historico = () => {
 
             children={
                 <>
-                    <CardTituloSessao tituloSessao={"Histórico"} tituloInfo={"Área ainda ainda em desenvolvimetno"} />
+                    <CardTituloSessao tituloSessao={"Histórico"} tituloInfo={"Área ainda em desenvolvimetno"} />
                 </>
             }
         />

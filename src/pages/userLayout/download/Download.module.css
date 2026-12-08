@@ -1,8 +1,9 @@
-.containerDownloadGeral {
+.containerDownloadGeral,
+.areaImagensDownload {
     width: 100%;
     display: flex;
     flex-direction: column;
-    align-content: center;
+    align-items: center;
     justify-content: center;
     flex-wrap: wrap;
 }
@@ -10,4 +11,11 @@
 .containerDownloadGeral {
     padding: 30px 10px 35px 10px;
     border-top: 1px solid var(--bordaSuave);
+    height: 100%;
+    justify-content: flex-start;
+}
+
+.areaImagensDownload {
+    padding: 10px;
+    gap: 10px;
 }

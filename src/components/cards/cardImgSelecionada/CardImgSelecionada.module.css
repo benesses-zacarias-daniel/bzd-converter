@@ -1,24 +1,13 @@
-.areaDefinicoes {
-    width: 330px;
-    gap: 15px;
-    border: 2px solid var(--bordaSuave);
-    padding: 15px;
-    border-radius: 10px;
-    background: var(--branco);
-
+.areaCardImgSelecionada {
+    width: 320px;
+    padding: 10px;
 }
 
-.areaDefinicoes,
-.areaTituloDefinicoes,
-.tituloQualidade,
-.areaInputQualidade,
-.areaDimensoes,
-.areaLocal,
-.areaEscolhaDimensoes,
-.formatoImg,
-.qualidade,
-.containerLarguraAltura,
-.areaLarguraAltura {
+.areaCardImgSelecionada,
+.areaImgNome,
+.areaTamanhoStatus,
+.areaBtnRemover,
+.areaBtnConverter {
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -26,87 +15,55 @@
     flex-wrap: wrap;
 }
 
-.areaTituloDefinicoes,
-.tituloQualidade,
-.areaDimensoes,
-.areaLocal,
-.areaEscolhaDimensoes,
-.containerLarguraAltura,
-.areaLarguraAltura {
+.areaCardImgSelecionada,
+.areaImgNome,
+.areaTamanhoStatus {
     flex-direction: row;
     justify-content: space-between;
 }
 
-.areaTituloDefinicoes,
-.tituloQualidade,
-.areaInputQualidade,
-.areaEscolhaDimensoes,
-.areaDimensoes,
-.areaLocal,
-.containerLarguraAltura,
-.areaLarguraAltura {
-    width: 100%;
-}
-
-.areaEscolhaDimensoes {
-    flex: 1;
-    justify-content: flex-end;
-    gap: 8px;
-}
-
-.areaTituloDefinicoes,
-.areaInputQualidade,
-.areaDimensoes,
-.areaLocal {
-    border-bottom: 1px solid var(--bordaSuave);
-    padding: 0px 0px 15px 0px;
-}
-
-.areaInputQualidade {
+.areaCardImgSelecionada,
+.areaImgNome,
+.areaTamanhoStatus {
     gap: 10px;
 }
 
-.areaLocal {
-    padding: 0;
+.imagem {
+    width: 80px;
+    height: 70px;
+}
+
+.areaCardImgSelecionada,
+.imagem {
+    border: 2px solid var(--bordaSuave);
+    border-radius: 10px;
+}
+
+.areaCardImgSelecionada {
+    border-radius: 15px;
+}
+
+.btnRemoverImagem {
+    background: transparent;
     border: none;
 }
 
-.areaRadio {
-    display: flex;
-    flex-direction: row;
-    gap: 5px;
-    align-items: center;
-    justify-content: flex-start;
+.areaBtnConverter {
+    width: 100%;
 }
 
-.areaLabelRad {
-    width: auto;
-}
-
-.formatoImg,
-.qualidade {
-    background: var(--azulClaro);
-    width: auto;
-    border-radius: 10px;
-    width: 50px;
-    color: var(--azulEscuro);
+.btnConverterImagens {
+    width: 155px;
+    height: 35px;
+    border: none;
+    background: var(--azul);
     font-weight: 700;
+    color: var(--branco);
 }
 
-.formatoImg {
-    border: 1px solid var(--bordaSuave);
-}
-
-.areaLarguraAltura {
-    gap: 10px;
-    justify-content: flex-start;
-}
-
-.areaLarguraAltura input {
-    width: 220px;
-}
-
-.containerLarguraAltura {
-    gap: 15px;
-    padding: 10px 0px 0px 0px;
+.ponto {
+    width: 4px;
+    height: 4px;
+    border-radius: 10px;
+    background: var(--azulEscuro);
 }
