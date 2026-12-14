@@ -219,7 +219,7 @@ nav,
     from {
         opacity: 1;
         transform: translateX(0);
-        background: var(--transp);
+        background: var(--bordaSuave);
     }
 
     to {
@@ -237,6 +237,6 @@ nav,
     to {
         opacity: 1;
         transform: translateX(0);
-        background: var(--transp);
+        background: var(--bordaSuave);
     }
 }
