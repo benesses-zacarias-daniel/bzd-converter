@@ -133,7 +133,7 @@ const Sidebar = ({ mostrarMenu = false, onClickOcultar = () => { } }: SidebarPro
                                                             <>
                                                                 <Img src={(paginaActiva === "/historico") ? historicoAzul : historico} alt={historico} />
                                                                 <p className={style.sessaoTexto}>
-                                                                    Historico
+                                                                    Histórico
                                                                 </p>
                                                                 <div className={style.areaAlerta}>
                                                                     <div className={style.textoBrevemente}>Em breve</div>

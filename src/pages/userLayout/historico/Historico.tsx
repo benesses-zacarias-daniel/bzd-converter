@@ -7,7 +7,7 @@ const Historico = () => {
     return (
         <ContainerSection id={"containerHistoricoGeral"} className={style.containerHistoricoGeral} onClick={() => { }}
 
-            children={<p>BZD Historicos</p>}
+            children={<p>BZD Históricos</p>}
         />
     )
 }
