@@ -1,0 +1,17 @@
+:root {
+    /* Azul (cor de destaque) */
+    --azul: #006398;
+    --azulEscuro: #004A74;
+    --azulClaro: #E7F2FF;
+    /* Fundos */
+    --branco: #FFFFFF;
+    /* Texto */
+    --texto: #191C1E;
+    --textoSuave: #40474F;
+    /* Bordas */
+    --borda: #C0C7D1;
+    --bordaSuave: #c0c7d16a;
+    /* Estados */
+    --sucesso: #006A63;
+    --erro: #BA1A1A;
+}

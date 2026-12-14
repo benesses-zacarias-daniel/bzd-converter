@@ -1,0 +1,242 @@
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    flex-direction: column;
+    flex-wrap: wrap;
+}
+
+.containerMenu {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    cursor: pointer;
+    z-index: 99999;
+    animation: entradaMenu .8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    border-right: 1px solid var(--bordaSuave);
+
+}
+
+.pontoAutorMenu {
+    width: 10px;
+    height: 10px;
+    border-radius: 10px;
+    background: var(--azul);
+}
+
+.headerMenu,
+.footerMenu,
+.autorMenu,
+.areaBtnOcultar,
+.containerBtnsMenu,
+.linkMenu,
+.btnMenu,
+.areaPortifolio,
+.linkPortifolio,
+.areaAlerta {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.headerMenu {
+    padding: 5px 0px 15px 10px;
+}
+
+.footerMenu {
+    border-top: 1px solid var(--bordaSuave);
+    padding: 15px 10px 10px 0px;
+}
+
+
+.autorMenu {
+    width: auto;
+    justify-content: flex-start;
+    gap: 5px;
+    cursor: pointer;
+}
+
+.menuCont {
+    width: 100px;
+    justify-content: flex-end;
+}
+
+.pontoDownload {
+    width: 10px;
+    height: 10px;
+    border-radius: 10px;
+    background: var(--azul);
+    animation: piscar 2s infinite;
+}
+
+
+.iconeMenu {
+    width: 20px;
+    height: 20px;
+}
+
+
+.areaBtnOcultar {
+    flex: 1;
+    justify-content: flex-end;
+}
+
+.containerBtnsMenu {
+    flex: 1;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 10px;
+    padding: 10px 0px 0px 0px;
+}
+
+.btnMenOcult {
+    width: 40px;
+    height: 37px;
+    border: 1px solid var(--bordaSuave);
+    border: none;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    background-color: transparent;
+}
+
+.linkMenu {
+    text-decoration: none;
+    height: 45px;
+}
+
+.btnMenu {
+    height: 100%;
+    border: none;
+    background-color: transparent;
+    justify-content: flex-start !important;
+    padding: 10px;
+    color: var(--textoSuave);
+}
+
+.areaAlerta {
+    flex: 1;
+    justify-content: flex-end;
+}
+
+.textoBrevemente {
+    background: var(--bordaSuave);
+    color: var(--texto);
+    width: 70px;
+    height: 25px;
+    padding: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    border-radius: 10px;
+    font-weight: 500;
+}
+
+.btnMenu,
+.linkPortifolio {
+    font-weight: 550;
+}
+
+.sessaoLoc {
+    background: var(--azulClaro);
+    border: 1px solid var(--bordaSuave);
+    border-radius: 7px;
+}
+
+.sessaoLoc,
+.linkPortifolio {
+    color: var(--azul);
+}
+
+.sessaoTexto {
+    margin: 0;
+}
+
+.areaPortifolio {
+    flex: 1;
+
+}
+
+.linkPortifolio {
+    flex: 1;
+    justify-content: flex-end;
+    gap: 5px;
+}
+
+.ocultarMenu {
+    animation: ocultarMenu .9s ease forwards;
+}
+
+
+.contedeudoContaner {
+    width: 250px;
+    height: 100%;
+    background-color: var(--branco);
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 10px;
+    cursor: default;
+}
+
+.icone_faxar_menu {
+    width: 100%;
+    height: 60px;
+}
+
+nav,
+.contedeudoContaner,
+.icone_faxar_menu,
+.nome_marca_menu,
+.area_menu {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    flex-direction: column;
+    flex-wrap: wrap;
+}
+
+@keyframes piscar {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.3;
+    }
+}
+
+@keyframes ocultarMenu {
+    from {
+        opacity: 1;
+        transform: translateX(0);
+        background: var(--transp);
+    }
+
+    to {
+        opacity: 0;
+        transform: translateX(-100%);
+    }
+}
+
+@keyframes entradaMenu {
+    from {
+        opacity: 0;
+        transform: translateX(-100%);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+        background: var(--transp);
+    }
+}

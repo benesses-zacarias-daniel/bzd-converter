@@ -1,0 +1,7 @@
+@import './reset.css';
+@import './variaveis.css';
+
+body {
+    background: var(--branco);
+    font-weight: 400;
+}

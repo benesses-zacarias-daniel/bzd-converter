@@ -1,0 +1,15 @@
+.estiloPadrao {
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 5px;
+    border-radius: 7px;
+}
+
+.estiloPadrao:active,
+.estiloPadrao img:active {
+    transform: scale(.96);
+}

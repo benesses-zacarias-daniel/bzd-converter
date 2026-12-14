@@ -1,0 +1,66 @@
+.header,
+.autor,
+.menuCont {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.header {
+    height: 55px;
+    border-bottom: 1px solid var(--bordaSuave);
+    padding: 5px 10px 5px 10px;
+}
+
+.autor,
+.menuCont {
+    padding: 0;
+}
+
+.ponto {
+    width: 10px;
+    height: 10px;
+    border-radius: 10px;
+    background: var(--azulEscuro);
+    animation: piscar 2s infinite;
+}
+
+.autor {
+    width: 150px;
+    justify-content: flex-start;
+    gap: 5px;
+    cursor: pointer;
+}
+
+.menuCont {
+    width: 100px;
+    justify-content: flex-end;
+}
+
+.iconeMenu {
+    width: 25px;
+    height: 25px;
+}
+
+.btnMenCont {
+    width: 40px;
+    height: 37px;
+    border: 1px solid var(--borda);
+    background: transparent;
+}
+
+
+@keyframes piscar {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.3;
+    }
+}
