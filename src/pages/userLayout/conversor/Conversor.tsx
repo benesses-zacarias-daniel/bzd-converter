@@ -10,7 +10,7 @@ const Conversor = () => {
         <ContainerSection id={"containerConversorGeral"} className={style.containerConversorGeral} onClick={() => { }}
             children={
                 <>
-                    <CardTituloSessao tituloSessao={"Conversor de Imagens"} tituloInfo={""} />
+                    <CardTituloSessao tituloSessao={"Conversor de Imagens"} tituloInfo={"Converte e otimiza as tuas imagens facilmente, sem depender de internet."} />
 
                 </>
             }
