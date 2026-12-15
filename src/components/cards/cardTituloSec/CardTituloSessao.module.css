@@ -1,0 +1,17 @@
+.containerCardSessao {
+    width: 100%;
+    display: flex;
+    align-content: flex-start;
+    justify-content: center;
+    flex-direction: column;
+    padding: 0px 0px 10px 0px;
+}
+
+.containerCardSessao h4 {
+    color: var(--azul);
+}
+
+.containerCardSessao h3 {
+    padding: 15px 0px 0px 0px;
+    color: var(--texto);
+}
