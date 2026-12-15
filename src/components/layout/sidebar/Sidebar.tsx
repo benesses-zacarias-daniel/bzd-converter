@@ -143,6 +143,26 @@ const Sidebar = ({ mostrarMenu = false, onClickOcultar = () => { } }: SidebarPro
                                                         }
                                                     />
                                                 </Link>
+                                                <Link to={"baixarapps"} className={`${style.linkMenu} ${(paginaActiva === "/baixarapps") ? style.sessaoLoc : ""}`}>
+                                                    <Button type={"button"} className={`${style.btnMenu} ${(paginaActiva === "/baixarapps") ? style.sessaoLoc : ""}`} onClick={() => {
+                                                        onClickOcultarMenu();
+                                                        scrollPara("")
+                                                    }}
+                                                        children={
+                                                            <>
+                                                                <Img src={(paginaActiva === "/baixarapps") ? historicoAzul : historico} alt={historico} />
+                                                                <p className={style.sessaoTexto}>
+                                                                    Baixar Apps
+                                                                </p>
+                                                                <div className={style.areaAlerta}>
+                                                                    <div className={style.textoBrevemente}>Em breve</div>
+                                                                </div>
+                                                            </>
+
+                                                        }
+                                                    />
+                                                </Link>
+                                                
 
                                             </>
                                         }

@@ -3,6 +3,7 @@ import UserLayout from "../pages/userLayout/UserLayout";
 import Conversor from "../pages/userLayout/conversor/Conversor";
 import Download from "../pages/userLayout/download/Download";
 import Historico from "../pages/userLayout/historico/Historico";
+import BaixarApps from "../pages/userLayout/baixarApps/BaixarApps"
 
 const UserRoutes = () => {
     return (
@@ -12,6 +13,7 @@ const UserRoutes = () => {
                 <Route path={"conversor"} element={<Conversor />} />
                 <Route path={"download"} element={<Download />} />
                 <Route path={"historico"} element={<Historico />} />
+                <Route path={"baixarapps"} element={<BaixarApps />}/>
             </Route>
         </Routes>
     )
