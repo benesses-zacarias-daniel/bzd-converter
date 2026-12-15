@@ -101,7 +101,6 @@ const Sidebar = ({ mostrarMenu = false, onClickOcultar = () => { } }: SidebarPro
                                                                     Conversor
                                                                 </p>
                                                             </>
-
                                                         }
                                                     />
                                                 </Link>
@@ -120,7 +119,6 @@ const Sidebar = ({ mostrarMenu = false, onClickOcultar = () => { } }: SidebarPro
                                                                     <div className={style.pontoDownload}></div>
                                                                 </div>
                                                             </>
-
                                                         }
                                                     />
                                                 </Link>
@@ -139,7 +137,6 @@ const Sidebar = ({ mostrarMenu = false, onClickOcultar = () => { } }: SidebarPro
                                                                     <div className={style.textoBrevemente}>Em breve</div>
                                                                 </div>
                                                             </>
-
                                                         }
                                                     />
                                                 </Link>
@@ -158,7 +155,6 @@ const Sidebar = ({ mostrarMenu = false, onClickOcultar = () => { } }: SidebarPro
                                                                     <div className={style.textoBrevemente}>Em breve</div>
                                                                 </div>
                                                             </>
-
                                                         }
                                                     />
                                                 </Link>
