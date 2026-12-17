@@ -19,9 +19,34 @@ textarea {
 
 input:focus,
 textarea:focus {
-    color: var(--textoEscuro);
-    border: 2px solid var(--dourado) !important;
+    color: var(--texto);
+    border: 2px solid var(--borda) !important;
 }
+
+input[type="radio"] {
+    background: var(--branco);
+    color: var(--texto);
+    border: 2px solid var(--borda);
+    width: 15px;
+    height: 15px;
+}
+
+input[type="range"] {
+    width: 100%;
+    height: 5px;
+    background: var(--azulClaro);
+}
+
+input[type="range"]::-webkit-slider-thumb,
+input[type="range"]::-moz-range-thumb {
+    appearance: none;
+    background: var(--azul);
+    border: none;
+    border-radius: 100%;
+    width: 20px;
+    height: 20px;
+}
+
 
 .select {
     border: 2px solid var(--bordaSuave);

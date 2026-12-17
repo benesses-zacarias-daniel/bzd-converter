@@ -15,7 +15,7 @@ const CardTituloSessao = ({ tituloSessao, tituloInfo }: CardTituloSessaoProps) =
                     <h4>
                         {tituloSessao}
                     </h4>
-                    <h3>{tituloInfo}</h3>
+                    <p>{tituloInfo}</p>
                 </>
             }
         />

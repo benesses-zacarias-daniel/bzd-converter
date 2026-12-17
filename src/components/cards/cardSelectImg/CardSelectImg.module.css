@@ -1,0 +1,91 @@
+.areaSelectImg {
+    width: 100%;
+}
+
+.areaSelectImg,
+.labelImg,
+.fundoImgLabel,
+.labelBtn,
+.imgsAceites,
+.imagens {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.labelImg {
+    background: var(--branco);
+    height: 250px;
+    width: 330px;
+    border-radius: 10px;
+    padding: 5px;
+    border: 2px dashed var(--borda);
+    cursor: pointer;
+}
+
+.iconeInput {
+    width: 25px;
+    height: 25px;
+}
+
+.imgsAceites {
+    width: 100%;
+    flex-direction: row;
+}
+
+.imagens {
+    flex-direction: row;
+}
+
+.labelImg,
+.imgsAceites,
+.imagens {
+    gap: 10px;
+}
+
+.imgAceite {
+    width: auto;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.ponto {
+    width: 2px;
+    height: 2px;
+    border-radius: 10px;
+    background: var(--azulEscuro);
+}
+
+.areaOcultarInput {
+    display: none;
+}
+
+.fundoImgLabel {
+    background: var(--azulClaro);
+    width: 40px;
+    height: 40px;
+    border-radius: 20px;
+}
+
+.labelBtn {
+    width: 180px;
+    height: 38px;
+    flex-direction: row;
+    gap: 5px;
+    background: var(--texto);
+    border-radius: 7px;
+    color: var(--branco);
+    cursor: pointer;
+}
+
+.labelBtnIcone {
+    width: 20px;
+    height: 20px;
+}
+
+.labelBtn:active {
+    transform: scale(.96);
+}

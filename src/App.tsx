@@ -1,20 +1,26 @@
-import { BrowserRouter, Route, Routes } from 'react-router-dom';
 import './App.css';
-import "./style/global.css"
+import "./style/global.css";
+import { BrowserRouter, Route, Routes } from 'react-router-dom';
 import UserRoutes from './routes/UserRoutes';
+import ContainerSection from './components/common/containerSect/ContainerSection';
 
 const App = () => {
 
 
   return (
     <BrowserRouter>
-      <section className="containerApp">
-        <Routes children={
-          <Route path={"/*"} element={
-            <UserRoutes />
+      <ContainerSection id={"containerApp"} className={"containerApp"} onClick={() => { }}
+        children={
+
+          <Routes children={
+
+            <Route path={"/*"} element={
+              <UserRoutes />
+            } />
+
           } />
-        } />
-      </section>
+        }
+      />
     </BrowserRouter>
   )
 }

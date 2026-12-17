@@ -11,7 +11,7 @@
     color: var(--azul);
 }
 
-.containerCardSessao h3 {
+.containerCardSessao p {
     padding: 15px 0px 0px 0px;
     color: var(--texto);
 }

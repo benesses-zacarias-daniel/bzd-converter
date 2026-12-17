@@ -1,8 +1,17 @@
 .containerConversorGeral {
     width: 100%;
+}
+
+.containerConversorGeral,
+.containerConteudoConversor,
+.labelImg,
+.fundoImgLabel,
+.labelBtn,
+.imgsAceites,
+.imagens {
     display: flex;
     flex-direction: column;
-    align-content: center;
+    align-items: center;
     justify-content: center;
     flex-wrap: wrap;
 }
@@ -12,33 +21,22 @@
     border-top: 1px solid var(--bordaSuave);
 }
 
-
-.areaInputImagem {
-    align-items: flex-start;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-direction: column;
-    gap: 5px;
+.containerConteudoConversor {
     border: 2px solid transparent;
+    gap: 25px;
 }
 
 .areaLabel {
     width: 100%;
 }
 
-.lableImg {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    flex-wrap: wrap;
-    background-color: var(--branco);
-    height: 200px;
-    width: 290px;
+.labelImg {
+    background: var(--branco);
+    height: 250px;
+    width: 330px;
     border-radius: 10px;
     padding: 5px;
-    border: 3px dotted var(--borda);
+    border: 2px dashed var(--borda);
     cursor: pointer;
 }
 
@@ -47,10 +45,62 @@
     height: 25px;
 }
 
+.imgsAceites {
+    width: 100%;
+    flex-direction: row;
+}
+
+.imagens {
+    flex-direction: row;
+}
+
+.labelImg,
+.imgsAceites,
+.imagens {
+    gap: 10px;
+}
+
+.imgAceite {
+    width: auto;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.ponto {
+    width: 2px;
+    height: 2px;
+    border-radius: 10px;
+    background: var(--azulEscuro);
+}
+
 .areaOcultarInput {
     display: none;
 }
 
 .fundoImgLabel {
-    background-color: var(--azulClaro);
+    background: var(--azulClaro);
+    width: 40px;
+    height: 40px;
+    border-radius: 20px;
+}
+
+.labelBtn {
+    width: 170px;
+    height: 32px;
+    flex-direction: row;
+    gap: 5px;
+    background: var(--texto);
+    border-radius: 7px;
+    color: var(--branco);
+    cursor: pointer;
+}
+
+.labelBtnIcone {
+    width: 20px;
+    height: 20px;
+}
+
+.labelBtn:active {
+    transform: scale(.96);
 }
