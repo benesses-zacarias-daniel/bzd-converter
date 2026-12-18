@@ -17,8 +17,6 @@ nav {
     z-index: 99999;
     animation: entradaMenu .8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
     border-right: 1px solid var(--bordaSuave);
-    padding-top: calc(env(safe-area-inset-bottom, 24px)+12px);
-
 }
 
 .pontoAutorMenu {
