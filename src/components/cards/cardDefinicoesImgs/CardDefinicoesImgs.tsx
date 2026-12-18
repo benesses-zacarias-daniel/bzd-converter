@@ -98,7 +98,7 @@ const CardDefinicoesImgs = () => {
                                                 <>
                                                     <div className={style.areaLarguraAltura}>
                                                         <div className={style.areaLabelRad}>
-                                                            <label htmlFor="largura">Largura/width:</label>
+                                                            <label htmlFor="largura">Largura (px):</label>
                                                         </div>
                                                         <InputNormal id={"largura"} placeholder={"250"} type={"number"} value={dimensao.largura} onChange={(evt) => {
                                                             onChangeDimensao(evt, false)
@@ -106,7 +106,7 @@ const CardDefinicoesImgs = () => {
                                                     </div>
                                                     <div className={style.areaLarguraAltura}>
                                                         <div className={style.areaLabelRad}>
-                                                            <label htmlFor="altura">Altura/height:</label>
+                                                            <label htmlFor="altura">Altura (px)   :</label>
                                                         </div>
                                                         <InputNormal id={"altura"} placeholder={"250"} type={"number"} value={dimensao.altura} onChange={(evt) => {
                                                             onChangeDimensao(evt, true)

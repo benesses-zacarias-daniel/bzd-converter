@@ -16,7 +16,9 @@
 .areaLocal,
 .areaEscolhaDimensoes,
 .formatoImg,
-.qualidade {
+.qualidade,
+.containerLarguraAltura,
+.areaLarguraAltura {
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -28,7 +30,9 @@
 .tituloQualidade,
 .areaDimensoes,
 .areaLocal,
-.areaEscolhaDimensoes {
+.areaEscolhaDimensoes,
+.containerLarguraAltura,
+.areaLarguraAltura {
     flex-direction: row;
     justify-content: space-between;
 }
@@ -38,7 +42,9 @@
 .areaInputQualidade,
 .areaEscolhaDimensoes,
 .areaDimensoes,
-.areaLocal {
+.areaLocal,
+.containerLarguraAltura,
+.areaLarguraAltura {
     width: 100%;
 }
 
@@ -89,4 +95,18 @@
 
 .formatoImg {
     border: 1px solid var(--bordaSuave);
+}
+
+.areaLarguraAltura {
+    gap: 10px;
+    justify-content: flex-start;
+}
+
+.areaLarguraAltura input {
+    width: 220px;
+}
+
+.containerLarguraAltura {
+    gap: 15px;
+    padding: 10px 0px 0px 0px;
 }
