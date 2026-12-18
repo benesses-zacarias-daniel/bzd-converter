@@ -15,10 +15,12 @@ import fechar from "../../../assets/icones/fechar.svg";
 import conversor from "../../../assets/icones/tunel.svg";
 import download from "../../../assets/icones/checkSeta.svg";
 import historico from "../../../assets/icones/periodo.svg";
+import devices from "../../../assets/icones/devices.svg";
 
 import conversorAzul from "../../../assets/icones/tunelA.svg";
 import downloadAzul from "../../../assets/icones/checkSetaA.svg";
 import historicoAzul from "../../../assets/icones/periodoA.svg";
+import devicesAzul from "../../../assets/icones/devicesA.svg";
 
 import logo from "../../../assets/logo/logoBZDConvRed.webp";
 import abrir from "../../../assets/icones/abrir.svg";
@@ -147,13 +149,10 @@ const Sidebar = ({ mostrarMenu = false, onClickOcultar = () => { } }: SidebarPro
                                                     }}
                                                         children={
                                                             <>
-                                                                <Img src={(paginaActiva === "/baixarapps") ? historicoAzul : historico} alt={historico} />
+                                                                <Img src={(paginaActiva === "/baixarapps") ? devicesAzul : devices} alt={historico} />
                                                                 <p className={style.sessaoTexto}>
                                                                     Baixar Apps
                                                                 </p>
-                                                                <div className={style.areaAlerta}>
-                                                                    <div className={style.textoBrevemente}>Em breve</div>
-                                                                </div>
                                                             </>
                                                         }
                                                     />

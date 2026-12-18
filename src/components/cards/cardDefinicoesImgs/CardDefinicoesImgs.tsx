@@ -64,7 +64,7 @@ const CardDefinicoesImgs = () => {
                                         {qualidade}%
                                     </div>
                                 </div>
-                                <InputRange id={"inputQualidade"} onChange={(evt) => { onChangeQualidade(evt) }} value={qualidade} />
+                                <InputRange id={"inputQualidade"} style={{ background: `linear-gradient( to right, #E6F2Fe ${qualidade}%, #f8f9fdb6 ${qualidade}%)` }} onChange={(evt) => { onChangeQualidade(evt) }} value={qualidade} />
                             </>
 
                         }

@@ -40,12 +40,12 @@ input[type="range"] {
 input[type="range"]::-webkit-slider-thumb,
 input[type="range"]::-moz-range-thumb {
     appearance: none;
-    background: var(--azul);
     border: none;
     border-radius: 100%;
     width: 20px;
     height: 20px;
-    accent-color: var(--azulClaro);
+    accent-color: var(--azul);
+    background-color: var(--azul);
 }
 
 
