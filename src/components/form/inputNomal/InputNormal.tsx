@@ -1,21 +1,20 @@
 import "../Input.css";
 
 interface InputNormalProps {
-    type: "text" | "phone";
+    type: string;
     id: string;
     placeholder: string;
-    value: string;
-    className: string;
+    value: string | number;
+    className?: string;
     onChange: (evt: React.ChangeEvent<HTMLInputElement>) => void;
-    onInvalid: (evt: React.FormEvent<HTMLInputElement>) => void;
-    onInput: (evt: React.FormEvent<HTMLInputElement>) => void;
-    minLength?: number
+    onInvalid?: (evt: React.FormEvent<HTMLInputElement>) => void;
+    onInput?: (evt: React.FormEvent<HTMLInputElement>) => void;
 }
 
-const InputNormal = ({ type, id, placeholder, value, className = "", onChange = () => { }, onInvalid = () => { }, onInput = () => { }, minLength }: InputNormalProps) => {
+const InputNormal = ({ type, id, placeholder, value, className = "", onChange = () => { }, onInvalid = () => { }, onInput = () => { } }: InputNormalProps) => {
 
     return (
-        <input type={type} className={className} id={id} placeholder={placeholder} minLength={minLength} onInvalid={(evt) => { onInvalid(evt) }} onInput={(evt) => { onInput(evt) }} required={true} value={value} onChange={(evt) => { onChange(evt) }} />
+        <input type={type} className={className} id={id} placeholder={placeholder} value={value} onInvalid={(evt) => { onInvalid(evt) }} onInput={(evt) => { onInput(evt) }} required={true} onChange={(evt) => { onChange(evt) }} />
     );
 }
 

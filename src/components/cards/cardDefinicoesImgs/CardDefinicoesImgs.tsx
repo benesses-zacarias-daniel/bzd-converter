@@ -1,15 +1,18 @@
 import style from "./CardDefinicoesImgs.module.css";
+//hooks
+import { useState } from "react";
 //Componentes
 import ContainerDiv from "../../common/containerDiv/ContainerDiv";
 import InputRadio from "../../form/inputRadio/InputRadio";
-import { useEffect, useState } from "react";
 import InputRange from "../../form/inputRange/InputRange";
+import InputNormal from "../../form/inputNomal/InputNormal";
 
 
 const CardDefinicoesImgs = () => {
 
     const [novasDimensoes, setNovasDimensoes] = useState<boolean>(true);
     const [qualidade, setQualidade] = useState<number>(0);
+    const [dimensao, setDimensao] = useState({ "largura": "0", "altura": "0" });
 
     const onChangeNovasDimensoes = (mudar: boolean) => {
         setNovasDimensoes(mudar);
@@ -21,10 +24,22 @@ const CardDefinicoesImgs = () => {
         setQualidade(Number(value));
     }
 
-    useEffect(() => {
-        console.log(novasDimensoes);
+    const onChangeDimensao = (evt: React.ChangeEvent<HTMLInputElement>, alturaOuLargura: boolean) => {
+        const { value } = evt.target;
+        if (alturaOuLargura) {
+            setDimensao((prev) => {
+                return { ...prev, altura: value }
+            })
 
-    }, [novasDimensoes])
+            return;
+        }
+
+        setDimensao((prev) => {
+            return { ...prev, largura: value }
+        })
+
+        console.log(dimensao);
+    }
 
     return (
         <ContainerDiv id={"areaDefinicoes"} className={style.areaDefinicoes} onClick={() => { }}
@@ -46,12 +61,10 @@ const CardDefinicoesImgs = () => {
                                 <div className={style.tituloQualidade}>
                                     <h6>Qualidade</h6>
                                     <div className={style.qualidade}>
-                                        <code>
-                                            {qualidade}%
-                                        </code>
+                                        {qualidade}%
                                     </div>
                                 </div>
-                                <InputRange id={"inputQualidade"} onChange={(evt) => { onChangeQualidade(evt) }} />
+                                <InputRange id={"inputQualidade"} onChange={(evt) => { onChangeQualidade(evt) }} value={qualidade} />
                             </>
 
                         }
@@ -78,7 +91,32 @@ const CardDefinicoesImgs = () => {
                                         </>
                                     }
                                 />
-
+                                {
+                                    !novasDimensoes && (
+                                        <ContainerDiv id={"containerLarguraAltura"} className={style.containerLarguraAltura} onClick={() => { }}
+                                            children={
+                                                <>
+                                                    <div className={style.areaLarguraAltura}>
+                                                        <div className={style.areaLabelRad}>
+                                                            <label htmlFor="largura">Largura/width:</label>
+                                                        </div>
+                                                        <InputNormal id={"largura"} placeholder={"250"} type={"number"} value={dimensao.largura} onChange={(evt) => {
+                                                            onChangeDimensao(evt, false)
+                                                        }} />
+                                                    </div>
+                                                    <div className={style.areaLarguraAltura}>
+                                                        <div className={style.areaLabelRad}>
+                                                            <label htmlFor="altura">Altura/height:</label>
+                                                        </div>
+                                                        <InputNormal id={"altura"} placeholder={"250"} type={"number"} value={dimensao.altura} onChange={(evt) => {
+                                                            onChangeDimensao(evt, true)
+                                                        }} />
+                                                    </div>
+                                                </>
+                                            }
+                                        />
+                                    )
+                                }
                             </>
 
                         }

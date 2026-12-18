@@ -4,6 +4,7 @@
     border: 2px solid var(--bordaSuave);
     padding: 15px;
     border-radius: 10px;
+    background: var(--branco);
 
 }
 
