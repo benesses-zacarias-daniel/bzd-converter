@@ -1,24 +1,13 @@
-.areaDefinicoes {
-    width: 330px;
-    gap: 15px;
-    border: 2px solid var(--bordaSuave);
-    padding: 15px;
-    border-radius: 10px;
-    background: var(--branco);
-
+.areaSelectImg {
+    width: 100%;
 }
 
-.areaDefinicoes,
-.areaTituloDefinicoes,
-.tituloQualidade,
-.areaInputQualidade,
-.areaDimensoes,
-.areaLocal,
-.areaEscolhaDimensoes,
-.formatoImg,
-.qualidade,
-.containerLarguraAltura,
-.areaLarguraAltura {
+.areaSelectImg,
+.labelImg,
+.fundoImgLabel,
+.labelBtn,
+.imgsAceites,
+.imagens {
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -26,87 +15,77 @@
     flex-wrap: wrap;
 }
 
-.areaTituloDefinicoes,
-.tituloQualidade,
-.areaDimensoes,
-.areaLocal,
-.areaEscolhaDimensoes,
-.containerLarguraAltura,
-.areaLarguraAltura {
-    flex-direction: row;
-    justify-content: space-between;
+.labelImg {
+    background: var(--branco);
+    height: 250px;
+    width: 330px;
+    border-radius: 10px;
+    padding: 5px;
+    border: 2px dashed var(--borda);
+    cursor: pointer;
 }
 
-.areaTituloDefinicoes,
-.tituloQualidade,
-.areaInputQualidade,
-.areaEscolhaDimensoes,
-.areaDimensoes,
-.areaLocal,
-.containerLarguraAltura,
-.areaLarguraAltura {
+.iconeInput {
+    width: 25px;
+    height: 25px;
+}
+
+.imgsAceites {
     width: 100%;
+    flex-direction: row;
 }
 
-.areaEscolhaDimensoes {
-    flex: 1;
-    justify-content: flex-end;
-    gap: 8px;
+.imagens {
+    flex-direction: row;
 }
 
-.areaTituloDefinicoes,
-.areaInputQualidade,
-.areaDimensoes,
-.areaLocal {
-    border-bottom: 1px solid var(--bordaSuave);
-    padding: 0px 0px 15px 0px;
-}
-
-.areaInputQualidade {
+.labelImg,
+.imgsAceites,
+.imagens {
     gap: 10px;
 }
 
-.areaLocal {
-    padding: 0;
-    border: none;
+.imgAceite {
+    width: auto;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
 }
 
-.areaRadio {
-    display: flex;
+.ponto {
+    width: 2px;
+    height: 2px;
+    border-radius: 10px;
+    background: var(--azulEscuro);
+}
+
+.areaOcultarInput {
+    display: none;
+}
+
+.fundoImgLabel {
+    background: var(--azulClaro);
+    width: 40px;
+    height: 40px;
+    border-radius: 20px;
+}
+
+.labelBtn {
+    width: 180px;
+    height: 38px;
     flex-direction: row;
     gap: 5px;
-    align-items: center;
-    justify-content: flex-start;
+    background: var(--texto);
+    border-radius: 7px;
+    color: var(--branco);
+    cursor: pointer;
 }
 
-.areaLabelRad {
-    width: auto;
+.labelBtnIcone {
+    width: 20px;
+    height: 20px;
 }
 
-.formatoImg,
-.qualidade {
-    background: var(--azulClaro);
-    width: auto;
-    border-radius: 10px;
-    width: 50px;
-    color: var(--azulEscuro);
-    font-weight: 700;
-}
-
-.formatoImg {
-    border: 1px solid var(--bordaSuave);
-}
-
-.areaLarguraAltura {
-    gap: 10px;
-    justify-content: flex-start;
-}
-
-.areaLarguraAltura input {
-    width: 220px;
-}
-
-.containerLarguraAltura {
-    gap: 15px;
-    padding: 10px 0px 0px 0px;
+.labelBtn:active {
+    transform: scale(.96);
 }

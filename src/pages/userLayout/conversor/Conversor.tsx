@@ -5,6 +5,7 @@ import CardTituloSessao from "../../../components/cards/cardTituloSec/CardTitulo
 import ContainerDiv from "../../../components/common/containerDiv/ContainerDiv";
 import CardSelectImg from "../../../components/cards/cardSelectImg/CardSelectImg";
 import CardDefinicoesImgs from "../../../components/cards/cardDefinicoesImgs/CardDefinicoesImgs";
+import CardSelecionadas from "../../../components/cards/cardSelecionadas/CardSelecionadas";
 
 
 const Conversor = () => {
@@ -20,6 +21,7 @@ const Conversor = () => {
 
                                 <CardSelectImg />
                                 <CardDefinicoesImgs />
+                                <CardSelecionadas />
 
                             </>
                         } />
