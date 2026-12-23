@@ -1,5 +1,6 @@
 .areaDefinicoes {
-    width: 340px;
+    /* width: 340px; */
+    width: 100%;
     gap: 15px;
     border: 2px solid var(--bordaSuave);
     padding: 15px;

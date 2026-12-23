@@ -33,7 +33,7 @@ const CardBaixarApps = ({ arquivos }: CardImgSelecionadaProps) => {
 
     return (
 
-        arquivos.map((arquivo, pos) => {
+        arquivos?.map((arquivo, pos) => {
 
             return (
 
@@ -53,7 +53,7 @@ const CardBaixarApps = ({ arquivos }: CardImgSelecionadaProps) => {
                                             {arquivo?.recomendacoes?.map((recomendacao, posRecomendacao) => {
                                                 return (
                                                     <>
-                                                        <p>{recomendacao}</p>
+                                                        <p key={posRecomendacao}>{recomendacao}</p>
                                                         {posRecomendacao === arquivo?.recomendacoes?.length - 1 ? "" : <div className={style.ponto}></div>}
                                                     </>
                                                 )
