@@ -1,0 +1,47 @@
+[
+    {
+        "id": "android",
+        "nomeArquivo": "BZD Converter para Android",
+        "recomendacoes": [
+            "Recomendado",
+            "APK"
+        ],
+        "descricao": "Verão oficial para smartphones & tablets androids.",
+        "versao": "1.0.0",
+        "tamanho": "20",
+        "plataforma": "Android",
+        "textoBotao": "Baixar APK",
+        "linkDownload": "/apps/BZD Converter.apk",
+        "linkApp": ""
+    },
+    {
+        "id": "windows",
+        "nomeArquivo": "BZD Converter para ",
+        "recomendacoes": [
+            "Desktop",
+            "exe"
+        ],
+        "descricao": "Instalador nativo para windows",
+        "versao": "1.0.0",
+        "tamanho": "48",
+        "plataforma": "Windows ",
+        "textoBotao": "Baixar para Windows",
+        "linkDownload": "/apps/BZD Converter.exe",
+        "linkApp": ""
+    },
+    {
+        "id": "linux",
+        "nomeArquivo": "BZD Converter para ",
+        "recomendacoes": [
+            "AppImage",
+            "Deb"
+        ],
+        "descricao": "Versão optimizada para linux",
+        "versao": "1.0.0",
+        "tamanho": "60",
+        "plataforma": "Linux",
+        "textoBotao": "Baixar AppImage",
+        "linkDownload": "/apps/BZD Converter.appimage",
+        "linkApp": ""
+    }
+]

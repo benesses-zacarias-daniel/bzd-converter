@@ -3,6 +3,9 @@ import style from "./BaixarApps.module.css";
 import ContainerSection from "../../../components/common/containerSect/ContainerSection";
 import CardTituloSessao from "../../../components/cards/cardTituloSec/CardTituloSessao";
 import ContainerDiv from "../../../components/common/containerDiv/ContainerDiv";
+import CardBaixarApps from "../../../components/cards/cardBaixarApps/CardBaixarApps";
+//jsons
+import arquivosDownload from "../../../data/arquivosDownloadApps.json"
 
 const BaixarApps = () => {
 
@@ -13,7 +16,7 @@ const BaixarApps = () => {
                     <CardTituloSessao tituloSessao={"Baixar BZD Converter"} tituloInfo={"Escolhe a versão correspondente ao teu telemóvel ou computador."} />
                     <ContainerDiv id={"areaBaixarApps"} className={style.areaBaixarApps} onClick={() => { }}
                         children={
-                            <></>
+                            <CardBaixarApps arquivos={arquivosDownload} />
                         }
                     />
                 </>

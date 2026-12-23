@@ -1,0 +1,93 @@
+.containerCardBaixarApp {
+    width: 340px;
+    padding: 10px;
+    border: 1px solid var(--bordaSuave);
+    border-radius: 10px;
+    gap: 10px;
+    background-color: var(--branco);
+}
+
+.containerCardBaixarApp,
+.areaIconeNomeRecomendacao,
+.recomendacoes,
+.areaDescricao,
+.areaVeraoPlataforma,
+.areaIcone,
+.areaBotaoBaixar,
+.linkBaixarApp {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.ponto {
+    width: 2px;
+    height: 2px;
+    border-radius: 10px;
+    background: var(--azulEscuro);
+}
+
+.areaIconeNomeRecomendacao,
+.areaDescricao {
+    gap: 10px;
+}
+
+.areaIconeNomeRecomendacao,
+.areaDescricao,
+.areaVeraoPlataforma,
+.areaBotaoBaixar {
+    width: 100%;
+}
+
+.areaIconeNomeRecomendacao,
+.areaDescricao {
+    align-items: flex-start;
+}
+
+.recomendacoes {
+    width: auto;
+    background: var(--azulClaro);
+    padding: 5px;
+    border: 1px solid var(--bordaSuave);
+    border-radius: 20px;
+}
+
+.recomendacoes,
+.areaVeraoPlataforma,
+.areaBotaoBaixar,
+.linkBaixarApp {
+    align-items: center;
+    flex-direction: row;
+    gap: 5px;
+}
+
+.areaVeraoPlataforma {
+    justify-content: flex-start;
+}
+
+.areaIcone {
+    width: 38px;
+    height: 38px;
+    background: var(--bordaSuave);
+    border-radius: 6px;
+}
+
+.iconesPlataformas {
+    width: 25px;
+    height: 25px;
+}
+
+.linkBaixarApp {
+    width: 190px;
+    height: 38px;
+    background: var(--azul);
+    border-radius: 6px;
+    color: var(--branco);
+    font-weight: 700;
+}
+
+.nomePlataforma {
+    color: var(--azulEscuro);
+}
