@@ -8,6 +8,7 @@ import download from "../../../assets/icones/download.svg";
 import smartphone from "../../../assets/icones/smartphone.svg";
 import windows from "../../../assets/icones/windows.svg";
 import linux from "../../../assets/icones/linux.svg";
+import { Fragment } from "react/jsx-runtime";
 //Tipos
 
 type arquivos = {
@@ -52,10 +53,10 @@ const CardBaixarApps = ({ arquivos }: CardImgSelecionadaProps) => {
                                         <div className={style.recomendacoes}>
                                             {arquivo?.recomendacoes?.map((recomendacao, posRecomendacao) => {
                                                 return (
-                                                    <>
-                                                        <p key={posRecomendacao}>{recomendacao}</p>
+                                                    <Fragment key={posRecomendacao}>
+                                                        <p>{recomendacao}</p>
                                                         {posRecomendacao === arquivo?.recomendacoes?.length - 1 ? "" : <div className={style.ponto}></div>}
-                                                    </>
+                                                    </Fragment>
                                                 )
                                             })}
                                         </div>
