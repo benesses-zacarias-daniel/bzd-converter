@@ -29,23 +29,29 @@ import abrir from "../../../assets/icones/abrir.svg";
 type SidebarProps = {
     mostrarMenu: boolean;
     onClickOcultar: (val: boolean) => void;
+    footer: boolean;
 }
 
-const Sidebar = ({ mostrarMenu = false, onClickOcultar = () => { } }: SidebarProps) => {
+const Sidebar = ({ mostrarMenu = false, footer, onClickOcultar = () => { } }: SidebarProps) => {
 
     const [fade, setFade] = useState<boolean>(false);
     const { pathname } = useLocation();
     const [paginaActiva, setPaginaActiva] = useState<string>(pathname);
-    const estiloContainer = `${style.containerMenu} ${fade ? style.ocultarMenu : ""}`;
+
+    const estiloContainer = `${footer ? style.containerFooter : style.containerMenu} ${fade ? style.ocultarMenu : ""}`;
+    const estiloConteudo = `${footer ? style.conteudoFooter : style.contedeudoContaner}`;
+    const estiloSessaoActiva = `${footer ? style.sessaoLocFooter : style.sessaoLoc}`;
+
     const onClickOcultarMenu = () => {
-        setTimeout(() => {
-            setFade(false);
-            onClickOcultar(false);
-        }, 2000);
+        if (!footer) {
+            setTimeout(() => {
+                setFade(false);
+                onClickOcultar(false);
+            }, 2000)
 
-        setFade(true);
+            setFade(true)
+        }
     }
-
 
     useEffect(() => {
         setPaginaActiva(pathname)
@@ -63,7 +69,7 @@ const Sidebar = ({ mostrarMenu = false, onClickOcultar = () => { } }: SidebarPro
                     onClickOcultarMenu();
                 }}
                     children={
-                        <ContainerDiv className={style.contedeudoContaner} id={"contedeudoContaner"} onClick={(evt) => {
+                        <ContainerDiv className={estiloConteudo} id={"contedeudoContaner"} onClick={(evt) => {
                             evt.stopPropagation();
                         }}
                             children={
@@ -75,16 +81,23 @@ const Sidebar = ({ mostrarMenu = false, onClickOcultar = () => { } }: SidebarPro
                                                     onClickOcultarMenu();
                                                 }}>
                                                     <Logo marca={"Converter"} foco={"BZD"} scrMarca={logo} altMarca={"Logo do BZD Converter"} />
+                                                    {footer && (<div className={style.sloganFooter}>
+                                                        <em>
+                                                            Texto pequeno de slogan
+                                                        </em>
+                                                    </div>)}
                                                 </div>
-                                                <div className={style.areaBtnOcultar}>
-                                                    <Button onClick={() => {
-                                                        onClickOcultarMenu();
-                                                    }} type={"button"} className={style.btnMenOcult}
-                                                        children={
-                                                            <Img src={fechar} alt={"Ícone de X"} className={style.iconeMenu} />
-                                                        }
-                                                    />
-                                                </div>
+                                                {!footer && (
+                                                    <div className={style.areaBtnOcultar}>
+                                                        <Button onClick={() => {
+                                                            onClickOcultarMenu();
+                                                        }} type={"button"} className={style.btnMenOcult}
+                                                            children={
+                                                                <Img src={fechar} alt={"Ícone de X"} className={style.iconeMenu} />
+                                                            }
+                                                        />
+                                                    </div>
+                                                )}
                                             </>
                                         }
                                     />
@@ -92,13 +105,15 @@ const Sidebar = ({ mostrarMenu = false, onClickOcultar = () => { } }: SidebarPro
                                         children={
                                             <>
                                                 <Link to={"conversor"} className={`${style.linkMenu}`}>
-                                                    <Button type={"button"} className={`${style.btnMenu} ${paginaActiva === "/conversor" ? style.sessaoLoc : ""}`} onClick={() => {
+                                                    <Button type={"button"} className={`${style.btnMenu} ${paginaActiva === "/conversor" ? estiloSessaoActiva : ""}`} onClick={() => {
                                                         onClickOcultarMenu();
-                                                        scrollPara("")
+                                                        setTimeout(() => {
+                                                            scrollPara("containerConversorGeral");
+                                                        }, 100)
                                                     }}
                                                         children={
                                                             <>
-                                                                <Img src={(paginaActiva === "/conversor") ? conversorAzul : conversor} alt={conversor} />
+                                                                {!footer && (<Img src={(paginaActiva === "/conversor") ? conversorAzul : conversor} alt={conversor} />)}
                                                                 <p className={style.sessaoTexto}>
                                                                     Conversor
                                                                 </p>
@@ -107,49 +122,61 @@ const Sidebar = ({ mostrarMenu = false, onClickOcultar = () => { } }: SidebarPro
                                                     />
                                                 </Link>
                                                 <Link to={"download"} className={`${style.linkMenu}`}>
-                                                    <Button type={"button"} className={`${style.btnMenu} ${(paginaActiva === "/download") ? style.sessaoLoc : ""}`} onClick={() => {
+                                                    <Button type={"button"} className={`${style.btnMenu} ${(paginaActiva === "/download") ? estiloSessaoActiva : ""}`} onClick={() => {
                                                         onClickOcultarMenu();
-                                                        scrollPara("")
+                                                        setTimeout(() => {
+                                                            scrollPara("containerDownloadGeral");
+                                                        }, 100)
                                                     }}
                                                         children={
                                                             <>
-                                                                <Img src={(paginaActiva === "/download") ? downloadAzul : download} alt={download} />
-                                                                <p className={style.sessaoTexto}>
+                                                                {!footer && (<Img src={(paginaActiva === "/download") ? downloadAzul : download} alt={download} />)}
+                                                                <p
+                                                                    className={style.sessaoTexto}>
                                                                     Download
                                                                 </p>
-                                                                <div className={style.areaAlerta}>
-                                                                    <div className={style.pontoDownload}></div>
-                                                                </div>
+                                                                {!footer && (
+                                                                    <div className={style.areaAlerta}>
+                                                                        <div className={style.pontoDownload}></div>
+                                                                    </div>
+                                                                )}
                                                             </>
                                                         }
                                                     />
                                                 </Link>
-                                                <Link to={"historico"} className={`${style.linkMenu} ${(paginaActiva === "/historico") ? style.sessaoLoc : ""}`}>
-                                                    <Button type={"button"} className={`${style.btnMenu} ${(paginaActiva === "/historico") ? style.sessaoLoc : ""}`} onClick={() => {
+                                                <Link to={"historico"}>
+                                                    <Button type={"button"} className={`${style.btnMenu} ${(paginaActiva === "/historico") ? estiloSessaoActiva : ""}`} onClick={() => {
                                                         onClickOcultarMenu();
-                                                        scrollPara("")
+                                                        setTimeout(() => {
+                                                            scrollPara("containerHistoricoGeral")
+                                                        }, 100)
                                                     }}
                                                         children={
                                                             <>
-                                                                <Img src={(paginaActiva === "/historico") ? historicoAzul : historico} alt={historico} />
-                                                                <p className={style.sessaoTexto}>
+                                                                {!footer && (<Img src={(paginaActiva === "/historico") ? historicoAzul : historico} alt={historico} />)}
+                                                                <p
+                                                                    className={style.sessaoTexto}>
                                                                     Histórico
                                                                 </p>
-                                                                <div className={style.areaAlerta}>
-                                                                    <div className={style.textoBrevemente}>Em breve</div>
-                                                                </div>
+                                                                {!footer && (
+                                                                    <div className={style.areaAlerta}>
+                                                                        <div className={style.textoBrevemente}>Em breve</div>
+                                                                    </div>
+                                                                )}
                                                             </>
                                                         }
                                                     />
                                                 </Link>
-                                                <Link to={"baixarapps"} className={`${style.linkMenu} ${(paginaActiva === "/baixarapps") ? style.sessaoLoc : ""}`}>
-                                                    <Button type={"button"} className={`${style.btnMenu} ${(paginaActiva === "/baixarapps") ? style.sessaoLoc : ""}`} onClick={() => {
+                                                <Link to={"baixarapps"}>
+                                                    <Button type={"button"} className={`${style.btnMenu} ${(paginaActiva === "/baixarapps") ? estiloSessaoActiva : ""}`} onClick={() => {
                                                         onClickOcultarMenu();
-                                                        scrollPara("")
+                                                        setTimeout(() => {
+                                                            scrollPara("containerBaixarAppsGeral")
+                                                        }, 100)
                                                     }}
                                                         children={
                                                             <>
-                                                                <Img src={(paginaActiva === "/baixarapps") ? devicesAzul : devices} alt={historico} />
+                                                                {!footer && (<Img src={(paginaActiva === "/baixarapps") ? devicesAzul : devices} alt={historico} />)}
                                                                 <p className={style.sessaoTexto}>
                                                                     Baixar Apps
                                                                 </p>
@@ -162,23 +189,27 @@ const Sidebar = ({ mostrarMenu = false, onClickOcultar = () => { } }: SidebarPro
                                             </>
                                         }
                                     />
-                                    <ContainerDiv className={style.footerMenu} id={"footerMenu"} onClick={() => { }}
-                                        children={
-                                            <>
-                                                <div className={style.areaVersao}>
-                                                    <code>
-                                                        v1.0.0
-                                                    </code>
-                                                </div>
-                                                <div className={style.areaPortifolio}>
-                                                    <a href="https://benesses-dev.vercel.app" target={"_blank"} className={style.linkPortifolio}>
-                                                        <p>Portifólio</p>
-                                                        <Img src={abrir} alt={"Ícone de link"} />
-                                                    </a>
-                                                </div>
-                                            </>
-                                        }
-                                    />
+                                    {
+                                        !footer && (
+                                            <ContainerDiv className={style.footerMenu} id={"footerMenu"} onClick={() => { }}
+                                                children={
+                                                    <>
+                                                        <div className={style.areaVersao}>
+                                                            <code>
+                                                                v1.0.0
+                                                            </code>
+                                                        </div>
+                                                        <div className={style.areaPortifolio}>
+                                                            <a href="https://benesses-dev.vercel.app" target={"_blank"} className={style.linkPortifolio}>
+                                                                <p>Portifólio</p>
+                                                                <Img src={abrir} alt={"Ícone de link"} />
+                                                            </a>
+                                                        </div>
+                                                    </>
+                                                }
+                                            />
+                                        )
+                                    }
                                 </>
                             }
                         />

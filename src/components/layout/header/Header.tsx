@@ -28,7 +28,7 @@ const Header = () => {
                     } onClick={() => { onClickControlMenu(true) }} type={"button"} className={style.btnMenCont} />
                 </div>
             </header>
-            <Sidebar mostrarMenu={showMenu} onClickOcultar={() => { onClickControlMenu(false) }} />
+            <Sidebar mostrarMenu={showMenu} footer={false} onClickOcultar={() => { onClickControlMenu(false) }} />
         </>
     )
 }
