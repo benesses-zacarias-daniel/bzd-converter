@@ -3,6 +3,7 @@ import style from "./Footer.module.css";
 import Sidebar from "../sidebar/Sidebar";
 //jsons
 import dadosAutor from "../../../data/dadosAutor.json"
+import abrirPortfolio from "../../../utils/abrirLink";
 
 const Footer = () => {
     const ano = new Date().getFullYear();
@@ -13,7 +14,7 @@ const Footer = () => {
             <div className={style.textoFooter}>
                 © {ano} Todos os direitos reservados - Desenvolvido por <strong className={style.nomeAutor}>
                     <abbr title="Benesses Zacarias Daniel">
-                        <a href={dadosAutor.linkSobre} target="_blank">
+                        <a href={dadosAutor.linkSobre} onClick={() => { abrirPortfolio }} target="_blank">
                             {dadosAutor.nomeAutor}
                         </a>
                     </abbr>

@@ -24,6 +24,7 @@ import devicesAzul from "../../../assets/icones/devicesA.svg";
 
 import logo from "../../../assets/logo/logoBZDConvRed.webp";
 import abrir from "../../../assets/icones/abrir.svg";
+import abrirPortfolio from "../../../utils/abrirLink";
 //Tipos
 
 type SidebarProps = {
@@ -200,7 +201,7 @@ const Sidebar = ({ mostrarMenu = false, footer, onClickOcultar = () => { } }: Si
                                                             </code>
                                                         </div>
                                                         <div className={style.areaPortifolio}>
-                                                            <a href="https://benesses-dev.vercel.app" target={"_blank"} className={style.linkPortifolio}>
+                                                            <a href={"https://benesses-dev.vercel.app"} onClick={() => { abrirPortfolio }} target={"_blank"} className={style.linkPortifolio}>
                                                                 <p>Portifólio</p>
                                                                 <Img src={abrir} alt={"Ícone de link"} />
                                                             </a>
