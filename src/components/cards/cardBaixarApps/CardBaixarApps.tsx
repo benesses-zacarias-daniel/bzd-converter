@@ -73,7 +73,7 @@ const CardBaixarApps = ({ arquivos }: CardImgSelecionadaProps) => {
                                         <div className={style.areaVeraoPlataforma}>
                                             <p>v{arquivo?.versao}</p>
                                             <div className={style.ponto}></div>
-                                            <p>{arquivo?.tamanho}</p>
+                                            <p>{arquivo?.tamanho} MB</p>
                                             <div className={style.ponto}></div>
                                             <p>{arquivo?.plataforma}</p>
                                         </div>
